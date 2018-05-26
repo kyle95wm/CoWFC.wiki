@@ -5,7 +5,9 @@ The Admin page is an essential part of the CoWFC fork. This page allows an admin
 The CoWFC fork has many features that the DWC Network Server emulator does not. These features are broken down in the points below:
 
 ## Bans
-CoWFC offers many bans. They will be listed bwlow:
+CoWFC offers many bans. Additionally, bans can either be unlimited (forever) or for a certain number of minutes. This feature does not exist on Polaris's version, so this fork is much better in that respect. Certain ban types, such as Misc Bans, will cause the banned user to be kicked from the room when the ProfileServer (in CoWFC Core) is called.
+
+**_PLEASE NOTE: At this time, there is NO way to manually kick a player from the server. You must give them an Misc ban for a few minutes to kick them._**
 
 ### Misc. Bans
 These bans, ban the linked IP address to a specific user. This type of ban is enough to prevent them from using console identifier modifiers to circumvent bans.
